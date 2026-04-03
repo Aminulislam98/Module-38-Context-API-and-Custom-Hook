@@ -1,9 +1,10 @@
 import "./App.css";
+import Form from "./Component/Form/Form";
 
 function App() {
   return (
     <>
-      <h1 className="">Get started</h1>
+      <Form></Form>
     </>
   );
 }
