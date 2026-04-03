@@ -4,6 +4,7 @@ const Form = () => {
   const handleForm = (e) => {
     e.preventDefault();
     console.log(e.target.name.value);
+    console.log(e.target.email.value);
   };
   return (
     <div className="m-10">
@@ -12,6 +13,8 @@ const Form = () => {
         onSubmit={handleForm}
       >
         <input type="text" name="name" placeholder="Enter Your Name" />
+        <br />
+        <input type="text" name="email" placeholder="Enter Your Email" />
         <br />
         <input
           className="border  px-4 bg-green-600 "
