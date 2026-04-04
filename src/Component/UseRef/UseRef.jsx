@@ -24,7 +24,7 @@ const UseRef = () => {
         <input
           type="password"
           name="password"
-          placeholder="Enter Password"
+          placeholder="Enter Passwordd"
           id=""
         />
         <input type="submit" placeholder="Submit" />
