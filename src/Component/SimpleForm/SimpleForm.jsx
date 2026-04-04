@@ -2,8 +2,16 @@ import React, { useState } from "react";
 
 const SimpleForm = () => {
   const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+
   const changeHandler = (e) => {
     console.log(e.target.value);
+    setPassword(e.target.value);
+    if (password.length < 7) {
+      setError("Password must be more than 7 character ");
+    } else {
+      setError("");
+    }
   };
   const submitHandler = (e) => {
     e.preventDefault();
@@ -26,6 +34,7 @@ const SimpleForm = () => {
           id=""
         />
       </form>
+      <p className="text-red-700">{error}</p>
     </div>
   );
 };
