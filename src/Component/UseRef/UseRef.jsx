@@ -2,9 +2,14 @@ import React, { useRef } from "react";
 
 const UseRef = () => {
   const nameRef = useRef("");
+  const passRef = useRef("");
+  const emailRef = useRef("");
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log(nameRef.current.value);
+    const name = nameRef.current.value;
+    const password = passRef.current.value;
+    const email = emailRef.current.value;
+    console.log(name, email, password);
   };
   return (
     <div>
@@ -17,11 +22,18 @@ const UseRef = () => {
         <input
           ref={nameRef}
           type="name"
-          name="Name"
+          name="name"
           placeholder="Enter Your Name"
         />
-        <input type="email" name="email" placeholder="Enter Your Email" id="" />
         <input
+          ref={emailRef}
+          type="email"
+          name="email"
+          placeholder="Enter Your Email"
+          id=""
+        />
+        <input
+          ref={passRef}
           type="password"
           name="password"
           placeholder="Enter Passwordd"
